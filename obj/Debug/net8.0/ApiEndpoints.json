@@ -1,0 +1,34 @@
+[
+  {
+    "ContainingType": "TaskManager.Controllers.AccountController",
+    "Method": "Login",
+    "RelativePath": "api/Account/login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "login",
+        "Type": "TaskManager.Models.LoginModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TaskManager.Controllers.AccountController",
+    "Method": "Signup",
+    "RelativePath": "api/Account/Signup",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "SignUp",
+        "Type": "TaskManager.Models.SignupModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
